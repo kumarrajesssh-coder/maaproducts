@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Maa products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-body">
+    <!-- Admin Login (if not logged in) -->
+    <div class="admin-login" id="adminLogin">
+        <div class="login-box">
+            <h2>Admin Login</h2>
+            <form id="adminLoginForm">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard (shown after login) -->
+    <div class="admin-dashboard" id="adminDashboard" style="display: none;">
+        <nav class="admin-nav">
+            <div class="admin-nav-brand">
+                <h2>🫒 Admin Panel</h2>
+            </div>
+            <div class="admin-nav-menu">
+                <a href="#dashboard" class="nav-link active">Dashboard</a>
+                <a href="#orders" class="nav-link">Orders</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#customers" class="nav-link">Customers</a>
+                <a href="#content" class="nav-link">Content</a>
+                <a href="#reports" class="nav-link">Reports</a>
+                <button class="btn-logout" id="logoutBtn">Logout</button>
+            </div>
+        </nav>
+
+        <div class="admin-content">
+            <!-- Dashboard -->
+            <div class="admin-section active" id="dashboardSection">
+                <h1>Dashboard</h1>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total Orders</h3>
+                        <p class="stat-number">1,234</p>
+                        <span class="stat-change">+12% from last month</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Revenue</h3>
+                        <p class="stat-number">₹45,678</p>
+                        <span class="stat-change">+8% from last month</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Customers</h3>
+                        <p class="stat-number">856</p>
+                        <span class="stat-change">+5% from last month</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Products</h3>
+                        <p class="stat-number">12</p>
+                        <span class="stat-change">Active products</span>
+                    </div>
+                </div>
+
+                <div class="dashboard-sections">
+                    <div class="dashboard-card">
+                        <h3>Recent Orders</h3>
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                    <th>Date</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#1234</td>
+                                    <td>John Doe</td>
+                                    <td>₹89.99</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                    <td>2024-01-15</td>
+                                </tr>
+                                <tr>
+                                    <td>#1233</td>
+                                    <td>Jane Smith</td>
+                                    <td>₹149.99</td>
+                                    <td><span class="status shipped">Shipped</span></td>
+                                    <td>2024-01-14</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <h3>Best Selling Products</h3>
+                        <ul class="best-sellers">
+                            <li>1. Cold-Pressed Coconut Oil - 234 units</li>
+                            <li>2. Cold-Pressed Groundnut Oil - 189 units</li>
+                            <li>3. Cold-Pressed Sesame Oil - 156 units</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Orders Management -->
+            <div class="admin-section" id="ordersSection">
+                <h1>Order Management</h1>
+                <div class="admin-filters">
+                    <select>
+                        <option>All Status</option>
+                        <option>Pending</option>
+                        <option>Packed</option>
+                        <option>Shipped</option>
+                        <option>Delivered</option>
+                    </select>
+                    <input type="text" placeholder="Search orders...">
+                </div>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Products</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1234</td>
+                            <td>John Doe</td>
+                            <td>Coconut Oil x2</td>
+                            <td>₹89.99</td>
+                            <td>
+                                <select class="status-select">
+                                    <option>Pending</option>
+                                    <option>Packed</option>
+                                    <option>Shipped</option>
+                                    <option>Delivered</option>
+                                </select>
+                            </td>
+                            <td>
+                                <button class="btn-small">View</button>
+                                <button class="btn-small">Invoice</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Products Management -->
+            <div class="admin-section" id="productsSection">
+                <h1>Product Management</h1>
+                <button class="btn btn-primary" id="addProductBtn">Add New Product</button>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Cold-Pressed Coconut Oil</td>
+                            <td>₹32.99</td>
+                            <td>150</td>
+                            <td><span class="status active">Active</span></td>
+                            <td>
+                                <button class="btn-small">Edit</button>
+                                <button class="btn-small">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Customers Management -->
+            <div class="admin-section" id="customersSection">
+                <h1>Customer Management</h1>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Orders</th>
+                            <th>Total Spent</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>John Doe</td>
+                            <td>john@example.com</td>
+                            <td>5</td>
+                            <td>₹450.00</td>
+                            <td>
+                                <button class="btn-small">View</button>
+                                <button class="btn-small">Orders</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Content Management -->
+            <div class="admin-section" id="contentSection">
+                <h1>Content Management</h1>
+                <div class="content-tabs">
+                    <button class="tab-btn active">Banners</button>
+                    <button class="tab-btn">Testimonials</button>
+                    <button class="tab-btn">Blog Posts</button>
+                </div>
+                <div class="content-area">
+                    <h3>Homepage Banners</h3>
+                    <button class="btn btn-primary">Add Banner</button>
+                </div>
+            </div>
+
+            <!-- Reports -->
+            <div class="admin-section" id="reportsSection">
+                <h1>Reports</h1>
+                <div class="report-filters">
+                    <select>
+                        <option>Daily</option>
+                        <option>Weekly</option>
+                        <option>Monthly</option>
+                        <option>Yearly</option>
+                    </select>
+                    <input type="date">
+                    <button class="btn btn-primary">Generate Report</button>
+                </div>
+                <div class="report-content">
+                    <h3>Sales Report</h3>
+                    <p>Report data will be displayed here...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Admin login
+        document.getElementById('adminLoginForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('adminLogin').style.display = 'none';
+            document.getElementById('adminDashboard').style.display = 'block';
+        });
+
+        // Logout
+        document.getElementById('logoutBtn').addEventListener('click', () => {
+            document.getElementById('adminLogin').style.display = 'block';
+            document.getElementById('adminDashboard').style.display = 'none';
+        });
+
+        // Navigation
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+                document.querySelectorAll('.admin-section').forEach(s => s.classList.remove('active'));
+                link.classList.add('active');
+                const section = link.getAttribute('href').substring(1) + 'Section';
+                document.getElementById(section).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
+

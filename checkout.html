@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Maa products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-brand" aria-label="Maa products">
+                <div class="logo">🫒</div>
+                <span class="brand-text">Maa products</span>
+            </a>
+
+            <div class="nav-center">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Our Oils</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <div class="nav-search">
+                    <input type="search" id="siteSearch" placeholder="Search oils, e.g. coconut" aria-label="Search site">
+                </div>
+                <button class="cart-icon" id="cartIcon" aria-label="Open cart">🛒<span class="cart-badge" id="cartBadge">0</span></button>
+                <a href="products.html" class="btn btn-primary nav-cta">Shop</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+        <div class="container">
+            <h1 class="checkout-title">Checkout</h1>
+            
+            <div class="checkout-content">
+                <div class="checkout-form-side">
+                    <!-- Guest Checkout / Login -->
+                    <div class="checkout-option">
+                        <h3>Checkout Options</h3>
+                        <div class="checkout-tabs">
+                            <button class="tab-btn active" data-tab="guest">Guest Checkout</button>
+                            <button class="tab-btn" data-tab="login">Login</button>
+                            <button class="tab-btn" data-tab="register">Register</button>
+                        </div>
+                        
+                        <div class="tab-content active" id="guest">
+                            <p>Continue as guest or create an account for faster checkout</p>
+                        </div>
+                        
+                        <div class="tab-content" id="login">
+                            <form class="login-form">
+                                <div class="form-group">
+                                    <label>Email</label>
+                                    <input type="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Password</label>
+                                    <input type="password" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Login</button>
+                            </form>
+                        </div>
+                        
+                        <div class="tab-content" id="register">
+                            <form class="register-form">
+                                <div class="form-group">
+                                    <label>Full Name</label>
+                                    <input type="text" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Email</label>
+                                    <input type="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Password</label>
+                                    <input type="password" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Create Account</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Address -->
+                    <div class="checkout-section-form">
+                        <h3>Shipping Address</h3>
+                        <form class="shipping-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input id="firstName" name="firstName" type="text" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input id="lastName" name="lastName" type="text" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input id="email" name="email" type="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone *</label>
+                                <input id="phone" name="phone" type="tel" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="address">Address *</label>
+                                <input id="address" name="address" type="text" required>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City *</label>
+                                    <input id="city" name="city" type="text" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="state">State *</label>
+                                    <input id="state" name="state" type="text" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="zip">ZIP Code *</label>
+                                    <input id="zip" name="zip" type="text" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="country">Country *</label>
+                                <select id="country" name="country" required>
+                                    <option value="US">United States</option>
+                                    <option value="IN">India</option>
+                                    <option value="UK">United Kingdom</option>
+                                </select>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Payment Method -->
+                    <div class="checkout-section-form">
+                        <h3>Payment Method</h3>
+                        <div class="payment-methods">
+                            <div class="payment-option">
+                                <input type="radio" name="payment" id="upi" value="upi" checked>
+                                <label for="upi">
+                                    <span class="payment-icon">💳</span>
+                                    <span>UPI</span>
+                                </label>
+                            </div>
+                            <div class="payment-option">
+                                <input type="radio" name="payment" id="card" value="card">
+                                <label for="card">
+                                    <span class="payment-icon">💳</span>
+                                    <span>Credit/Debit Card</span>
+                                </label>
+                            </div>
+                            <div class="payment-option">
+                                <input type="radio" name="payment" id="netbanking" value="netbanking">
+                                <label for="netbanking">
+                                    <span class="payment-icon">🏦</span>
+                                    <span>Net Banking</span>
+                                </label>
+                            </div>
+                            <div class="payment-option">
+                                <input type="radio" name="payment" id="cod" value="cod">
+                                <label for="cod">
+                                    <span class="payment-icon">💰</span>
+                                    <span>Cash on Delivery (COD)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Card Details (if card selected) -->
+                        <div class="card-details" id="cardDetails">
+                            <div class="form-group">
+                                <label>Card Number</label>
+                                <input type="text" placeholder="1234 5678 9012 3456">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Expiry Date</label>
+                                    <input type="text" placeholder="MM/YY">
+                                </div>
+                                <div class="form-group">
+                                    <label>CVV</label>
+                                    <input type="text" placeholder="123">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Cardholder Name</label>
+                                <input type="text">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coupon Code -->
+                    <div class="checkout-section-form">
+                        <h3>Coupon Code</h3>
+                        <div class="coupon-section">
+                            <input type="text" placeholder="Enter coupon code" id="couponCode">
+                            <button class="btn btn-secondary" id="applyCoupon">Apply</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-items" id="summaryItems">
+                        <!-- Dynamically populated from cart -->
+                    </div>
+                    
+                    <div class="summary-totals">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="subtotal">₹0.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span>Free</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax</span>
+                            <span id="tax">₹0.00</span>
+                        </div>
+                        <div class="summary-row discount" id="discountRow" style="display: none;">
+                            <span>Discount</span>
+                            <span id="discountAmount">-₹0.00</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span id="orderTotal">₹0.00</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-large btn-place-order" id="placeOrderBtn">Place Order</button>
+                    
+                    <div class="security-badges">
+                        <p>🔒 Secure Payment</p>
+                        <p>✅ 100% Secure Checkout</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo"><h3>🫒 Maa products</h3></a>
+                <p>Premium cold-pressed oils, sustainably sourced.</p>
+                <div class="trust-badges">FSSAI • Organic • ISO</div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">Our Oils</a></li>
+                    <li><a href="bulk-orders.html">Bulk Orders</a></li>
+                    <li><a href="subscription.html">Subscriptions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-support">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="shipping-policy.html">Shipping</a></li>
+                    <li><a href="refund-policy.html">Refunds</a></li>
+                    <li><a href="privacy-policy.html">Privacy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-news">
+                <h4>Stay Updated</h4>
+                <p>Subscribe for recipes, offers & stories</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                    <label for="newsletterEmail" class="sr-only">Email address</label>
+                    <input id="newsletterEmail" type="email" placeholder="Your email" required />
+                    <button class="btn btn-primary" type="submit">Subscribe</button>
+                </form>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="Facebook">Facebook</a>
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 Maa products — <a href="privacy-policy.html">Privacy</a> • <a href="terms.html">Terms</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Load cart items and display in order summary
+        function displayOrderSummary() {
+            const summaryItems = document.getElementById('summaryItems');
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+            if (cart.length === 0) {
+                summaryItems.innerHTML = '<p style="text-align: center; padding: 20px; color: #666;">Your cart is empty. <a href="products.html">Continue Shopping</a></p>';
+                document.getElementById('subtotal').textContent = '₹0.00';
+                document.getElementById('tax').textContent = '₹0.00';
+                document.getElementById('orderTotal').textContent = '₹0.00';
+                document.getElementById('placeOrderBtn').disabled = true;
+                return;
+            }
+
+            // Display cart items
+            let subtotal = 0;
+            summaryItems.innerHTML = cart.map(item => {
+                const itemTotal = item.price * item.quantity;
+                subtotal += itemTotal;
+                return `
+                    <div class="summary-item">
+                        <span>${item.name} x ${item.quantity}</span>
+                        <span>₹${itemTotal.toFixed(2)}</span>
+                    </div>
+                `;
+            }).join('');
+
+            // Calculate tax (5% GST)
+            const tax = subtotal * 0.05;
+            const total = subtotal + tax;
+
+            // Update totals
+            document.getElementById('subtotal').textContent = '₹' + subtotal.toFixed(2);
+            document.getElementById('tax').textContent = '₹' + tax.toFixed(2);
+            document.getElementById('orderTotal').textContent = '₹' + total.toFixed(2);
+
+            // Store totals for coupon calculation
+            window.baseTotal = total;
+            window.subtotalAmount = subtotal;
+        }
+
+        // Load order summary on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            displayOrderSummary();
+
+            // Tab switching
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+                    btn.classList.add('active');
+                    document.getElementById(btn.getAttribute('data-tab')).classList.add('active');
+                });
+            });
+
+            // Payment method selection
+            document.querySelectorAll('input[name="payment"]').forEach(radio => {
+                radio.addEventListener('change', () => {
+                    const cardDetails = document.getElementById('cardDetails');
+                    if (radio.value === 'card') {
+                        cardDetails.style.display = 'block';
+                    } else {
+                        cardDetails.style.display = 'none';
+                    }
+                });
+            });
+
+            // Coupon code
+            document.getElementById('applyCoupon').addEventListener('click', () => {
+                const code = document.getElementById('couponCode').value;
+                if (code === 'SAVE10') {
+                    const discountAmount = (window.subtotalAmount * 0.10);
+                    const newTotal = window.baseTotal - discountAmount;
+                    
+                    document.getElementById('discountRow').style.display = 'flex';
+                    document.getElementById('discountAmount').textContent = '-₹' + discountAmount.toFixed(2);
+                    document.getElementById('orderTotal').textContent = '₹' + newTotal.toFixed(2);
+                    alert('Coupon applied! 10% discount added.');
+                } else {
+                    alert('Invalid coupon code. Try "SAVE10" for 10% off!');
+                }
+            });
+
+            // Place order
+            document.getElementById('placeOrderBtn').addEventListener('click', () => {
+                const cart = JSON.parse(localStorage.getItem('cart')) || [];
+                if (cart.length === 0) {
+                    alert('Your cart is empty!');
+                    return;
+                }
+                
+                alert('Order placed successfully! You will receive a confirmation email shortly.');
+                localStorage.removeItem('cart');
+                window.location.href = 'index.html';
+            });
+        });
+    </script>
+</body>
+</html>
+

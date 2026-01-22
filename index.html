@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maa products - Premium Natural Oils</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-brand" aria-label="Maa products">
+                <div class="logo">🫒</div>
+                <span class="brand-text">Maa products</span>
+            </a>
+
+            <div class="nav-center">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Our Oils</a></li>
+                    <li><a href="health-benefits.html">Health Benefits</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <div class="nav-search">
+                    <input type="search" id="siteSearch" placeholder="Search oils, e.g. coconut" aria-label="Search site">
+                </div>
+                <button class="cart-icon" id="cartIcon" aria-label="Open cart">🛒<span class="cart-badge" id="cartBadge">0</span></button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <picture class="hero-picture" aria-hidden="true">
+            <source type="image/webp" srcset="assets/hero-maa-800.webp 800w, assets/hero-maa-1600.webp 1600w, assets/hero-maa-2400.webp 2400w" sizes="(max-width: 768px) 100vw, 1200px">
+            <source type="image/jpeg" srcset="assets/hero-maa-800.jpg 800w, assets/hero-maa-1600.jpg 1600w, assets/hero-maa-2400.jpg 2400w" sizes="(max-width: 768px) 100vw, 1200px">
+            <img src="assets/hero-maa-1600.jpg" alt="Bottles of cold-pressed oils on a rustic table" class="hero-image" loading="lazy">
+        </picture>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+            <div class="hero-badges">
+                <span class="badge">Pure</span>
+                <span class="badge">Traditional</span>
+                <span class="badge">Chemical-Free</span>
+            </div>
+            <h1 class="hero-title">Premium Maa products</h1>
+            <p class="hero-subtitle">Pure, natural oils extracted the traditional way to preserve nutrients and flavor</p>
+            <div class="hero-cta">
+                <a href="products.html" class="btn btn-primary">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- USP Highlights Section -->
+    <section class="usp-section">
+        <div class="container">
+            <div class="usp-grid">
+                <div class="usp-item">
+                    <div class="usp-icon">🪵</div>
+                    <h3>Wood-Pressed</h3>
+                    <p>Traditional wooden press extraction method</p>
+                </div>
+                <div class="usp-item">
+                    <div class="usp-icon">❄️</div>
+                    <h3>No Heat</h3>
+                    <p>Cold extraction preserves all nutrients</p>
+                </div>
+                <div class="usp-item">
+                    <div class="usp-icon">🔬</div>
+                    <h3>Lab Tested</h3>
+                    <p>Certified purity and quality assurance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best-Selling Oils Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Best-Selling Oils</h2>
+            <p class="section-subtitle">Our most popular cold-pressed oils, loved by thousands of customers</p>
+            <div class="products-grid">
+                <div class="product-card" data-product="Cold-Pressed Coconut Oil" data-price="32.99" data-id="1">
+                    <div class="product-image" role="img" aria-label="Cold-Pressed Coconut Oil">
+                        <img src="assets/product-coconut.svg" alt="Cold-Pressed Coconut Oil" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Cold-Pressed Coconut Oil</h3>
+                    <p>Pure, unrefined coconut oil extracted using traditional cold-press method</p>
+                    <div class="product-sizes">
+                        <span class="size-tag">500ml</span>
+                        <span class="size-tag">1L</span>
+                        <span class="size-tag">5L</span>
+                    </div>
+                    <span class="price">₹32.99</span>
+                    <div class="product-actions">
+                        <button class="btn btn-cart">Add to Cart</button>
+                        <a href="product-detail.html?id=1" class="btn btn-view">Quick View</a>
+                    </div>
+                </div>
+                <div class="product-card" data-product="Cold-Pressed Groundnut Oil" data-price="26.99" data-id="2">
+                    <div class="product-image" role="img" aria-label="Cold-Pressed Groundnut Oil">
+                        <img src="assets/product-groundnut.svg" alt="Cold-Pressed Groundnut Oil" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Cold-Pressed Groundnut Oil</h3>
+                    <p>Nutty flavor groundnut oil, perfect for cooking and health benefits</p>
+                    <div class="product-sizes">
+                        <span class="size-tag">500ml</span>
+                        <span class="size-tag">1L</span>
+                        <span class="size-tag">5L</span>
+                    </div>
+                    <span class="price">₹26.99</span>
+                    <div class="product-actions">
+                        <button class="btn btn-cart">Add to Cart</button>
+                        <a href="product-detail.html?id=2" class="btn btn-view">Quick View</a>
+                    </div>
+                </div>
+                <div class="product-card" data-product="Cold-Pressed Sesame Oil" data-price="28.99" data-id="3">
+                    <div class="product-image" role="img" aria-label="Cold-Pressed Sesame Oil">
+                        <img src="assets/product-sesame.svg" alt="Cold-Pressed Sesame Oil" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Cold-Pressed Sesame Oil</h3>
+                    <p>Rich, aromatic sesame oil with natural antioxidants and nutrients</p>
+                    <div class="product-sizes">
+                        <span class="size-tag">500ml</span>
+                        <span class="size-tag">1L</span>
+                        <span class="size-tag">5L</span>
+                    </div>
+                    <span class="price">₹28.99</span>
+                    <div class="product-actions">
+                        <button class="btn btn-cart">Add to Cart</button>
+                        <a href="product-detail.html?id=3" class="btn btn-view">Quick View</a>
+                    </div>
+                </div>
+                <div class="product-card" data-product="Cold-Pressed Mustard Oil" data-price="27.99" data-id="4">
+                    <div class="product-image" role="img" aria-label="Cold-Pressed Mustard Oil">
+                        <img src="https://source.unsplash.com/400x400/?mustard,mustard-seeds" alt="Cold-Pressed Mustard Oil in bottle" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Cold-Pressed Mustard Oil</h3>
+                    <p>Traditional mustard oil with strong flavor and medicinal properties</p>
+                    <div class="product-sizes">
+                        <span class="size-tag">500ml</span>
+                        <span class="size-tag">1L</span>
+                        <span class="size-tag">5L</span>
+                    </div>
+                    <span class="price">₹27.99</span>
+                    <div class="product-actions">
+                        <button class="btn btn-cart">Add to Cart</button>
+                        <a href="product-detail.html?id=4" class="btn btn-view">Quick View</a>
+                    </div>
+                </div>
+                <div class="product-card" data-product="Cold-Pressed Sunflower Oil" data-price="24.99" data-id="5">
+                    <div class="product-image" role="img" aria-label="Cold-Pressed Sunflower Oil">
+                        <img src="https://source.unsplash.com/400x400/?sunflower,sunflower-seeds" alt="Cold-Pressed Sunflower Oil in bottle" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Cold-Pressed Sunflower Oil</h3>
+                    <p>Light and healthy sunflower oil, rich in Vitamin E</p>
+                    <div class="product-sizes">
+                        <span class="size-tag">500ml</span>
+                        <span class="size-tag">1L</span>
+                        <span class="size-tag">5L</span>
+                    </div>
+                    <span class="price">₹24.99</span>
+                    <div class="product-actions">
+                        <button class="btn btn-cart">Add to Cart</button>
+                        <a href="product-detail.html?id=5" class="btn btn-view">Quick View</a>
+                    </div>
+                </div>
+                <div class="product-card" data-product="Cold-Pressed Olive Oil" data-price="35.99" data-id="6">
+                    <div class="product-image" role="img" aria-label="Cold-Pressed Olive Oil">
+                        <img src="https://source.unsplash.com/400x400/?olive,olive-oil" alt="Cold-Pressed Olive Oil in bottle" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Cold-Pressed Olive Oil</h3>
+                    <p>Extra virgin olive oil, cold-pressed for maximum health benefits</p>
+                    <div class="product-sizes">
+                        <span class="size-tag">500ml</span>
+                        <span class="size-tag">1L</span>
+                        <span class="size-tag">5L</span>
+                    </div>
+                    <span class="price">₹35.99</span>
+                    <div class="product-actions">
+                        <button class="btn btn-cart">Add to Cart</button>
+                        <a href="product-detail.html?id=6" class="btn btn-view">Quick View</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center section-cta">
+                <a href="products.html" class="btn btn-primary">View All Oils</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Benefits Section -->
+    <section class="benefits-section">
+        <div class="container">
+            <h2 class="section-title">Health Benefits</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">❤️</div>
+                    <h3>Heart Health</h3>
+                    <p>Rich in healthy fats that support cardiovascular health</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🧠</div>
+                    <h3>Brain Function</h3>
+                    <p>Omega-3 fatty acids enhance cognitive function</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💪</div>
+                    <h3>Nutrient Rich</h3>
+                    <p>Preserves vitamins and antioxidants naturally</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🌿</div>
+                    <h3>Digestive Health</h3>
+                    <p>Easy to digest and supports gut health</p>
+                </div>
+            </div>
+            <div class="text-center section-cta">
+                <a href="health-benefits.html" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"The best cold-pressed oil I've ever used! The quality is exceptional and the taste is authentic."</p>
+                    <div class="testimonial-author">
+                        <strong>Priya Sharma</strong>
+                        <span>Health Enthusiast</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"Our restaurant uses these oils exclusively. Our customers love the authentic flavor in our dishes."</p>
+                    <div class="testimonial-author">
+                        <strong>Rajesh Kumar</strong>
+                        <span>Restaurant Owner</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"As an Ayurveda practitioner, I recommend these oils to all my clients. Pure and traditional!"</p>
+                    <div class="testimonial-author">
+                        <strong>Dr. Anjali Patel</strong>
+                        <span>Ayurveda Expert</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications-section">
+        <div class="container">
+            <h2 class="section-title">Certifications & Quality</h2>
+            <div class="certifications-grid">
+                <div class="certification-item">
+                    <div class="cert-icon">✅</div>
+                    <h3>FSSAI Certified</h3>
+                    <p>Food Safety and Standards Authority of India</p>
+                </div>
+                <div class="certification-item">
+                    <div class="cert-icon">🌿</div>
+                    <h3>Organic Certified</h3>
+                    <p>100% organic and natural products</p>
+                </div>
+                <div class="certification-item">
+                    <div class="cert-icon">⭐</div>
+                    <h3>ISO Certified</h3>
+                    <p>International quality standards</p>
+                </div>
+                <div class="certification-item">
+                    <div class="cert-icon">🔬</div>
+                    <h3>Lab Tested</h3>
+                    <p>Regular quality and purity testing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Oil Consultation</h3>
+                    <p>Expert advice on choosing the right cold-pressed oil for your needs</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Fast Delivery</h3>
+                    <p>Secure packaging and reliable delivery to your doorstep</p>
+                </div>
+                <div class="service-card">
+                    <h3>Quality Guarantee</h3>
+                    <p>100% satisfaction guarantee on all our cold-pressed oils</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <strong>Email:</strong> info@coldpressedoils.com
+                    </div>
+                    <div class="info-item">
+                        <strong>Phone:</strong> +1 (555) 123-4567
+                    </div>
+                    <div class="info-item">
+                        <strong>Address:</strong> 123 Nature Street, Green City, GC 12345
+                    </div>
+                    <div class="info-item">
+                        <strong>Hours:</strong> Mon-Sat: 9AM - 6PM
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Your Phone">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo"><h3>🫒 Maa products</h3></a>
+                <p>Premium cold-pressed oils, sustainably sourced.</p>
+                <div class="trust-badges">FSSAI • Organic • ISO</div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">Our Oils</a></li>
+                    <li><a href="bulk-orders.html">Bulk Orders</a></li>
+                    <li><a href="subscription.html">Subscriptions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-support">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="shipping-policy.html">Shipping</a></li>
+                    <li><a href="refund-policy.html">Refunds</a></li>
+                    <li><a href="privacy-policy.html">Privacy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-news">
+                <h4>Stay Updated</h4>
+                <p>Subscribe for recipes, offers & stories</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                    <label for="newsletterEmail" class="sr-only">Email address</label>
+                    <input id="newsletterEmail" type="email" placeholder="Your email" required />
+                    <button class="btn btn-primary" type="submit">Subscribe</button>
+                </form>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="Facebook">Facebook</a>
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 Maa products — <a href="privacy-policy.html">Privacy</a> • <a href="terms.html">Terms</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="cart-empty">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: ₹<span id="cartTotal">0.00</span></strong>
+            </div>
+            <button class="btn btn-primary btn-checkout" id="checkoutBtn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

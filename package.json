@@ -1,0 +1,20 @@
+{
+  "name": "natural-products-site",
+  "version": "1.0.0",
+  "description": "A modern, responsive business website for a natural products company.",
+  "main": "script.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jsdom": "^21.1.2",
+    "sharp": "^0.34.5"
+  }
+}
